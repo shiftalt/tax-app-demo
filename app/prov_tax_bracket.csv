@@ -1,0 +1,65 @@
+tax_year,province,bracket_order,lower_bracket,upper_bracket,bracket_rate
+2026,alberta,1,$0,$61200,8%
+2026,alberta,2,$61200.01,$154259,10%
+2026,alberta,3,$154259.01,$185111,12%
+2026,alberta,4,$185111.01,$246813,13%
+2026,alberta,5,$246813.01,$370220,14%
+2026,alberta,6,$370220.01,unlimited,15%
+2026,british columbia,1,$0,$50363,5.6%
+2026,british columbia,2,$50363.01,$100728,7.7%
+2026,british columbia,3,$100728.01,$115648,10.5%
+2026,british columbia,4,$115648.01,$140430,12.29%
+2026,british columbia,5,$140430.01,$190405,14.7%
+2026,british columbia,6,$190405.01,$265545,16.8%
+2026,british columbia,7,$265545.01,unlimited,20.5%
+2026,manitoba,1,$0,$47564,10.8%
+2026,manitoba,2,$47564.01,$101200,12.75%
+2026,manitoba,3,$101200.01,unlimited,17.4%
+2026,new brunswick,1,$0,$52333,9.4%
+2026,new brunswick,2,$52333.01,$104666,14%
+2026,new brunswick,3,$104666.01,$193861,16%
+2026,new brunswick,4,$193861.01,unlimited,19.5%
+2026,newfoundland,1,$0,$44678,8.7%
+2026,newfoundland,2,$44678.01,$89354,14.5%
+2026,newfoundland,3,$89354.01,$159528,15.8%
+2026,newfoundland,4,$159528.01,$223340,17.8%
+2026,newfoundland,5,$223340.01,$285319,19.8%
+2026,newfoundland,6,$285319.01,$570638,20.8%
+2026,newfoundland,7,$570638.01,$1141275,21.3%
+2026,newfoundland,8,$1141275.01,unlimited,21.8%
+2026,northwest territories,1,$0,$53003,5.9%
+2026,northwest territories,2,$53003.01,$106009,8.6%
+2026,northwest territories,3,$106009.01,$172346,12.2%
+2026,northwest territories,4,$172346.01,unlimited,14.05%
+2026,nova scotia,1,$0,$30995,8.79%
+2026,nova scotia,2,$30995.01,$61991,14.95%
+2026,nova scotia,3,$61991.01,$97417,16.67%
+2026,nova scotia,4,$97417.01,$157124,17.5%
+2026,nova scotia,5,$157124.01,unlimited,21%
+2026,nunavut,1,$0,$55801,4%
+2026,nunavut,2,$55801.01,$111602,7%
+2026,nunavut,3,$111602.01,$181439,9%
+2026,nunavut,4,$181439.01,unlimited,11.5%
+2026,ontario,1,$0,$53891,5.05%
+2026,ontario,2,$53891.01,$107785,9.15%
+2026,ontario,3,$107785.01,$150000,11.16%
+2026,ontario,4,$150000.01,$220000,12.16%
+2026,ontario,5,$220000.01,unlimited,13.16%
+2026,prince edward island,1,$0,$33928,9.5%
+2026,prince edward island,2,$33928.01,$65820,13.47%
+2026,prince edward island,3,$65820.01,$106890,16.6%
+2026,prince edward island,4,$106890.01,$142520,17.62%
+2026,prince edward island,5,$142520.01,$200000,19%
+2026,prince edward island,6,$200000.01,unlimited,20%
+2026,quebec,1,$0,$54345,14%
+2026,quebec,2,$54345.01,$108680,19%
+2026,quebec,3,$108680.01,$132245,24%
+2026,quebec,4,$132245.01,unlimited,25.75%
+2026,saskatchewan,1,$0,$54532,10.5%
+2026,saskatchewan,2,$54532.01,$155805,12.5%
+2026,saskatchewan,3,$155805.01,unlimited,14.5%
+2026,yukon,1,$0,$58523,6.4%
+2026,yukon,2,$58523.01,$117045,9%
+2026,yukon,3,$117045.01,$181440,10.9%
+2026,yukon,4,$181440.01,$500000,12.8%
+2026,yukon,5,$500000.01,unlimited,15%
